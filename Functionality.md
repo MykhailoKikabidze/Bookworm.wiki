@@ -6,5 +6,5 @@
 6. Reviews (rating)
 7. News feed (constructor for moder)
 8.Settings
-9.***Selection of books***
-10.***Audio playback***
+9.(Selection of books)
+10.(Audio playback)
